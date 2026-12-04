@@ -2,7 +2,7 @@
 
 **AI Upskilling** is a web platform that helps students and developers reach their career goals. It assesses your current skills, finds the gaps for your target role, recommends what to learn next, builds a personal learning roadmap and tracks your progress. It's built with **React**, **TypeScript** and **Tailwind CSS**.
 
-🔗 **Live Demo:** https://ai-upskilling.onrender.com/profile
+🔗 **Live Demo:** https://ai-upskilling.onrender.com/
 
 ---
 
